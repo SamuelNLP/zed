@@ -15,4 +15,11 @@
       "ctrl-alt-p": "command_palette::Toggle",
     },
   },
+  {
+    "context": "Terminal",
+    "bindings": {
+      "alt-left": null,
+      "alt-right": null,
+    },
+  },
 ]
