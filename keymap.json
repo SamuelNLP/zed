@@ -20,6 +20,10 @@
     "bindings": {
       "alt-left": null,
       "alt-right": null,
+      "shift-enter": [
+        "terminal::SendText",
+        "\u001b\r"
+      ],
     },
   },
 ]
