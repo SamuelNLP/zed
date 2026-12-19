@@ -8,6 +8,7 @@
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
   "cli_default_open_behavior": "existing_window",
+  "scan_symlinks": "always",
   "git": {
     "blame": {
       "show_avatar": true

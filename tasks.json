@@ -1,0 +1,14 @@
+[
+  {
+    "label": "refresh zed tree",
+    "command": "bash",
+    "args": [
+      "-c",
+      "git status --porcelain >/dev/null 2>&1 || true; touch .zed-refresh 2>/dev/null || true; rm -f .zed-refresh 2>/dev/null || true"
+    ],
+    "reveal": "never",
+    "hide": "always",
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false
+  }
+]
