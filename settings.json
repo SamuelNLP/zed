@@ -90,6 +90,7 @@
   },
   "disable_ai": true,
   "file_scan_exclusions": [
+    "**/.claude",
     "**/__pycache__",
     "**/.pytest_cache",
     "**/.mypy_cache",
